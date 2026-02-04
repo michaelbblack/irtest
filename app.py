@@ -5,9 +5,15 @@ Run with: streamlit run app.py
 """
 
 import logging
+import sys
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime
 from io import BytesIO
+from pathlib import Path
+
+# Ensure the script's own directory is on sys.path so local imports work
+# (required for Windows embedded Python distributions)
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import pandas as pd
 import streamlit as st
