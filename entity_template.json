@@ -1,0 +1,623 @@
+{
+  "id": 12598647,
+  "broker": {
+    "id": 12825,
+    "name": "Tigran Live Test Agent",
+    "email": "test@test.com",
+    "country": "US",
+    "phone": 1234567890,
+    "isActive": true,
+    "isAdmin": false,
+    "agencyOffice": {
+      "id": 377,
+      "name": "Pacholo's Test Agency",
+      "type": "wholesale",
+      "address": {
+        "id": 753,
+        "addressAsString": "16501 Ventura Blvd.EncinoCalifornia91436US",
+        "address1": "16501 Ventura Blvd.",
+        "address2": "",
+        "city": "Encino",
+        "state": {
+          "id": 5,
+          "code": "CA",
+          "name": "California",
+          "type": "State"
+        },
+        "zip": 91436,
+        "country": "US"
+      },
+      "agency": {
+        "id": 312,
+        "name": "Pacholo's Test Agency"
+      },
+      "phone": "",
+      "extension": "",
+      "velocityId": 389866,
+      "legalName": "Pacholo's Test Agency",
+      "isActive": true
+    },
+    "velocityId": 4
+  },
+  "insured": {
+    "id": 285603,
+    "name": "Tyrrell Chevrolet Company",
+    "email": "",
+    "website": "",
+    "phone": "",
+    "physicalAddress": {
+      "id": 587297,
+      "addressAsString": "2142 W Lincoln WaycheyenneWyoming82001US",
+      "address1": "2142 W Lincoln Way",
+      "address2": "",
+      "city": "cheyenne",
+      "state": {
+        "id": 51,
+        "code": "WY",
+        "name": "Wyoming",
+        "type": "State"
+      },
+      "zip": 82001,
+      "country": "US"
+    },
+    "velocityId": 449023,
+    "status": "active",
+    "legalName": "Tyrrell Chevrolet Company",
+    "isFailedToSync": false
+  },
+  "product": {
+    "id": 1995,
+    "code": "NS",
+    "name": "NetGuard\u00ae Plus",
+    "isHnoaOffered": false,
+    "isEligibleForNewBusinessQuoting": true,
+    "daysApplicationValid": 90,
+    "marketType": "open_market",
+    "irWorkflowId": 462,
+    "status": "active",
+    "primaryContract": 1856,
+    "contract": 1856,
+    "isEligibleForAutoRating": true
+  },
+  "receivedAt": "2019-04-08 22:11:00",
+  "type": "new",
+  "velocityId": 12598647,
+  "status": "active",
+  "surplusLineFiler": "NAS",
+  "expirationDate": "2020-04-08 00:00:00",
+  "isIsBor": false,
+  "isBound": false,
+  "isQuoted": false,
+  "businessClass": {
+    "id": 359,
+    "name": "__BUSINESS_CLASS__"
+  },
+  "effectiveDate": "2019-04-08 00:00:00",
+  "isRateable": true,
+  "appDetails": [
+    {
+      "id": 867,
+      "code": "Advanced_Controls",
+      "value": "unknown",
+      "type": "ynu",
+      "isActive": true,
+      "disqualificationType": "none"
+    },
+    {
+      "id": 865,
+      "code": "Basic_Controls",
+      "value": "yes",
+      "type": "ynu",
+      "isActive": true,
+      "disqualificationType": "none"
+    },
+    {
+      "id": 861,
+      "code": "Competitors_Application",
+      "value": "no",
+      "type": "yn",
+      "isActive": true,
+      "disqualificationType": "none"
+    },
+    {
+      "id": 863,
+      "code": "Cyber_Crime_Claim",
+      "value": "no",
+      "type": "yn",
+      "isActive": true,
+      "disqualificationType": "none"
+    },
+    {
+      "id": 888,
+      "code": "Increased_Enhancements",
+      "value": "no",
+      "type": "yn",
+      "isActive": true,
+      "disqualificationType": "none"
+    },
+    {
+      "id": 866,
+      "code": "Intermediate_Controls",
+      "value": "unknown",
+      "type": "ynu",
+      "isActive": true,
+      "disqualificationType": "none"
+    },
+    {
+      "id": 862,
+      "code": "Network_Outage",
+      "value": "no",
+      "type": "yn",
+      "isActive": true,
+      "disqualificationType": "none"
+    },
+    {
+      "id": 864,
+      "code": "Other_Claims",
+      "value": "no",
+      "type": "yn",
+      "isActive": true,
+      "disqualificationType": "none"
+    },
+    {
+      "id": 882,
+      "code": "Sell_Ecig_Or_Vape_Products",
+      "value": "yes",
+      "type": "yn",
+      "isActive": true,
+      "disqualificationType": "none"
+    },
+    {
+      "id": 883,
+      "code": "Sell_Nutritional_Supplements_Beauty_Similar_Products",
+      "value": "yes",
+      "type": "yn",
+      "isActive": true,
+      "disqualificationType": "none"
+    }
+  ],
+  "businessClasses": [
+    {
+      "id": 59,
+      "businessClass": {
+        "id": 359,
+        "name": "__BUSINESS_CLASS__"
+      },
+      "isPrimary": true,
+      "disqualificationType": "none",
+      "submissionBusinessClassRatingCriteria": [
+        {
+          "id": 179,
+          "productBusinessClassRatingCriteria": {
+            "id": 108,
+            "ratingCriteria": {
+              "id": 3,
+              "name": "Revenue",
+              "type": "currency",
+              "code": "revenue"
+            },
+            "isRequired": true
+          },
+          "disqualificationType": "none",
+          "value": 0
+        },
+        {
+          "id": 180,
+          "productBusinessClassRatingCriteria": {
+            "id": 219,
+            "ratingCriteria": {
+              "id": null,
+              "name": "Records",
+              "type": "numeric",
+              "code": "records"
+            },
+            "isRequired": true
+          },
+          "disqualificationType": "none",
+          "value": 0
+        }
+      ]
+    }
+  ],
+  "hasPendingSubmissionAdditionalInfo": false,
+  "quote": {
+    "id": 2024728,
+    "isActive": true,
+    "isValid": true,
+    "step": "in_progress",
+    "type": "quote",
+    "policyIssuanceFee": 175,
+    "isSent": false,
+    "isBinderSent": false,
+    "isCommissionVisibleInQuote": true,
+    "minimumEarnedPremium": 0,
+    "isLocked": false,
+    "isPolicyIssuanceFeeTaxable": true,
+    "isPolicyIssuanceFeeInclude": true,
+    "isExpressRenewal": false,
+    "entityType": "quote",
+    "options": [
+      {
+        "id": 35828,
+        "number": 1,
+        "tax": 0,
+        "fees": 0,
+        "premium": 0,
+        "maximumPolicyAggregateLimit": "1MM",
+        "maximumPolicyAggregateLimitValue": 1000000,
+        "commissionRate": 22.5,
+        "carrierRate": 0,
+        "intermediaryRate": 0,
+        "formattedCommissionRate": 22.5,
+        "formattedCarrierRate": 0,
+        "formattedIntermediaryRate": 0,
+        "isIsBindOrderPlaced": false,
+        "optionCoverageGroups": [
+          {
+            "id": 70487,
+            "coverageGroup": {
+              "id": 42,
+              "name": "NetGuard\u00ae Plus",
+              "isDefault": true,
+              "isPrimary": true,
+              "isLineCodeRequired": true,
+              "isMaximumAggregateRetention": true,
+              "code": "cyber"
+            },
+            "groupLimit": "__LIMIT_GROUP__",
+            "aggregateLimit": "__AGG_LIMIT_GROUP__",
+            "retentionGroup": 0,
+            "retroactiveDateSettings": "full_unknown_prior_acts",
+            "subPremium": 0,
+            "isSelected": true,
+            "optionCoverageGroupItems": [
+              {
+                "id": 601433,
+                "isSelected": true,
+                "isEnabled": true,
+                "coverageGroupItem": {
+                  "id": 285,
+                  "name": "Multimedia Liability",
+                  "number": 1,
+                  "displayNumber": "I",
+                  "isIncludedByEndorsement": false,
+                  "isEnhancement": false,
+                  "code": "multimedia",
+                  "insuringAgreementType": "third_party_liability_insuring_agreements",
+                  "isDefault": true
+                },
+                "limitValue": 1000000,
+                "aggregateLimitValue": 1000000,
+                "retroactiveDateSettings": "full_unknown_prior_acts",
+                "subItems": []
+              },
+              {
+                "id": 601434,
+                "isSelected": true,
+                "isEnabled": true,
+                "coverageGroupItem": {
+                  "id": 286,
+                  "name": "Security and Privacy Liability",
+                  "number": 2,
+                  "displayNumber": "II",
+                  "isIncludedByEndorsement": false,
+                  "isEnhancement": false,
+                  "code": "security_privacy",
+                  "insuringAgreementType": "third_party_liability_insuring_agreements",
+                  "isDefault": true
+                },
+                "limitValue": 1000000,
+                "aggregateLimitValue": 1000000,
+                "retroactiveDateSettings": "full_unknown_prior_acts",
+                "subItems": []
+              },
+              {
+                "id": 601435,
+                "isSelected": true,
+                "isEnabled": true,
+                "coverageGroupItem": {
+                  "id": 287,
+                  "name": "Privacy Regulatory Defense and Penalties",
+                  "number": 3,
+                  "displayNumber": "III",
+                  "isIncludedByEndorsement": false,
+                  "isEnhancement": false,
+                  "code": "privacy_regulatory",
+                  "insuringAgreementType": "third_party_liability_insuring_agreements",
+                  "isDefault": true
+                },
+                "limitValue": 1000000,
+                "aggregateLimitValue": 1000000,
+                "retroactiveDateSettings": "full_unknown_prior_acts",
+                "subItems": []
+              },
+              {
+                "id": 601436,
+                "isSelected": true,
+                "isEnabled": true,
+                "coverageGroupItem": {
+                  "id": 288,
+                  "name": "PCI DSS Liability",
+                  "number": 4,
+                  "displayNumber": "IV",
+                  "isIncludedByEndorsement": false,
+                  "isEnhancement": false,
+                  "code": "pci_dss",
+                  "insuringAgreementType": "third_party_liability_insuring_agreements",
+                  "isDefault": true
+                },
+                "limitValue": 1000000,
+                "aggregateLimitValue": 1000000,
+                "retroactiveDateSettings": "full_unknown_prior_acts",
+                "subItems": []
+              },
+              {
+                "id": 601437,
+                "isSelected": true,
+                "isEnabled": true,
+                "coverageGroupItem": {
+                  "id": 289,
+                  "name": "TCPA Defense",
+                  "number": 5,
+                  "displayNumber": "V",
+                  "isIncludedByEndorsement": false,
+                  "isEnhancement": false,
+                  "code": "tcpa",
+                  "insuringAgreementType": "third_party_liability_insuring_agreements",
+                  "isDefault": true
+                },
+                "limitValue": 50000,
+                "aggregateLimitValue": 50000,
+                "retroactiveDateSettings": "full_unknown_prior_acts",
+                "subItems": []
+              },
+              {
+                "id": 601438,
+                "isSelected": true,
+                "isEnabled": true,
+                "coverageGroupItem": {
+                  "id": 290,
+                  "name": "Breach Event Costs",
+                  "number": 6,
+                  "displayNumber": "VI",
+                  "isIncludedByEndorsement": false,
+                  "isEnhancement": false,
+                  "code": "notification",
+                  "insuringAgreementType": "first_party_liability_insuring_agreements",
+                  "isDefault": true
+                },
+                "limitValue": 1000000,
+                "aggregateLimitValue": 1000000,
+                "retroactiveDateSettings": "full_unknown_prior_acts",
+                "subItems": []
+              },
+              {
+                "id": 601439,
+                "isSelected": true,
+                "isEnabled": true,
+                "coverageGroupItem": {
+                  "id": 291,
+                  "name": "Post Breach Remediation Costs",
+                  "number": 7,
+                  "displayNumber": "VII",
+                  "isIncludedByEndorsement": false,
+                  "isEnhancement": false,
+                  "code": "breach_remediation",
+                  "insuringAgreementType": "first_party_liability_insuring_agreements",
+                  "isDefault": true
+                },
+                "limitValue": 25000,
+                "aggregateLimitValue": 25000,
+                "retroactiveDateSettings": "full_unknown_prior_acts",
+                "subItems": []
+              },
+              {
+                "id": 601440,
+                "isSelected": true,
+                "isEnabled": true,
+                "coverageGroupItem": {
+                  "id": 292,
+                  "name": "BrandGuard\u00ae",
+                  "number": 8,
+                  "displayNumber": "VIII",
+                  "isIncludedByEndorsement": false,
+                  "isEnhancement": false,
+                  "code": "brandguard",
+                  "insuringAgreementType": "first_party_liability_insuring_agreements",
+                  "isDefault": true
+                },
+                "limitValue": 1000000,
+                "aggregateLimitValue": 1000000,
+                "retroactiveDateSettings": "full_unknown_prior_acts",
+                "subItems": []
+              },
+              {
+                "id": 601441,
+                "isSelected": true,
+                "isEnabled": true,
+                "coverageGroupItem": {
+                  "id": 293,
+                  "name": "System Failure",
+                  "number": 9,
+                  "displayNumber": "IX",
+                  "isIncludedByEndorsement": false,
+                  "isEnhancement": false,
+                  "code": "system_failure",
+                  "insuringAgreementType": "first_party_liability_insuring_agreements",
+                  "isDefault": true
+                },
+                "limitValue": 1000000,
+                "aggregateLimitValue": 1000000,
+                "retroactiveDateSettings": "full_unknown_prior_acts",
+                "subItems": []
+              },
+              {
+                "id": 601442,
+                "isSelected": true,
+                "isEnabled": true,
+                "coverageGroupItem": {
+                  "id": 294,
+                  "name": "Dependent System Failure",
+                  "number": 10,
+                  "displayNumber": "X",
+                  "isIncludedByEndorsement": false,
+                  "isEnhancement": false,
+                  "code": "dependent_sys_fail",
+                  "insuringAgreementType": "first_party_liability_insuring_agreements",
+                  "isDefault": true
+                },
+                "limitValue": 1000000,
+                "aggregateLimitValue": 1000000,
+                "retroactiveDateSettings": "full_unknown_prior_acts",
+                "subItems": []
+              },
+              {
+                "id": 601443,
+                "isSelected": true,
+                "isEnabled": true,
+                "coverageGroupItem": {
+                  "id": 295,
+                  "name": "Cyber Extortion",
+                  "number": 11,
+                  "displayNumber": "XI",
+                  "isIncludedByEndorsement": false,
+                  "isEnhancement": false,
+                  "code": "cyber_extortion",
+                  "insuringAgreementType": "first_party_liability_insuring_agreements",
+                  "isDefault": true
+                },
+                "limitValue": 1000000,
+                "aggregateLimitValue": 1000000,
+                "retroactiveDateSettings": "full_unknown_prior_acts",
+                "subItems": []
+              },
+              {
+                "id": 601444,
+                "isSelected": true,
+                "isEnabled": true,
+                "coverageGroupItem": {
+                  "id": 296,
+                  "name": "Cyber Crime",
+                  "number": 12,
+                  "displayNumber": "XII",
+                  "isIncludedByEndorsement": false,
+                  "isEnhancement": false,
+                  "code": "cyber_crime",
+                  "insuringAgreementType": "first_party_liability_insuring_agreements",
+                  "isDefault": true
+                },
+                "limitValue": 500000,
+                "aggregateLimitValue": 500000,
+                "retroactiveDateSettings": "full_unknown_prior_acts",
+                "subItems": []
+              },
+              {
+                "id": 601445,
+                "isSelected": true,
+                "isEnabled": true,
+                "coverageGroupItem": {
+                  "id": 297,
+                  "name": "Reward Expenses",
+                  "number": 13,
+                  "displayNumber": "XIII",
+                  "isIncludedByEndorsement": false,
+                  "isEnhancement": false,
+                  "code": "reward_exp",
+                  "insuringAgreementType": "first_party_liability_insuring_agreements",
+                  "isDefault": true
+                },
+                "limitValue": 50000,
+                "aggregateLimitValue": 50000,
+                "retroactiveDateSettings": "full_unknown_prior_acts",
+                "subItems": []
+              },
+              {
+                "id": 601446,
+                "isSelected": true,
+                "isEnabled": true,
+                "coverageGroupItem": {
+                  "id": 298,
+                  "name": "Court Attendance Costs",
+                  "number": 14,
+                  "displayNumber": "XIV",
+                  "isIncludedByEndorsement": false,
+                  "isEnhancement": false,
+                  "code": "court_attendance",
+                  "insuringAgreementType": "first_party_liability_insuring_agreements",
+                  "isDefault": true
+                },
+                "limitValue": 25000,
+                "aggregateLimitValue": 25000,
+                "retroactiveDateSettings": "full_unknown_prior_acts",
+                "subItems": []
+              },
+              {
+                "id": 601447,
+                "isSelected": true,
+                "isEnabled": true,
+                "coverageGroupItem": {
+                  "id": 299,
+                  "name": "Additional Defense Costs Limit (does not apply to TCPA Defense) ",
+                  "number": 15,
+                  "displayNumber": "XV",
+                  "isIncludedByEndorsement": false,
+                  "isEnhancement": false,
+                  "code": "additional_defense",
+                  "insuringAgreementType": "none",
+                  "isDefault": true
+                },
+                "limitValue": 1000000,
+                "aggregateLimitValue": 1000000,
+                "retroactiveDateSettings": "full_unknown_prior_acts",
+                "subItems": []
+              },
+              {
+                "id": 601448,
+                "isSelected": true,
+                "isEnabled": true,
+                "coverageGroupItem": {
+                  "id": 300,
+                  "name": "Breach Event Costs Outside Limit (Breach Event Costs will not reduce the Maximum Policy Aggregate Limit)",
+                  "number": 16,
+                  "displayNumber": "XVI",
+                  "isIncludedByEndorsement": false,
+                  "isEnhancement": false,
+                  "code": "notification_outside_limits",
+                  "insuringAgreementType": "none",
+                  "isDefault": true
+                },
+                "limitValue": "INCLUDED",
+                "aggregateLimitValue": "INCLUDED",
+                "retroactiveDateSettings": "full_unknown_prior_acts",
+                "subItems": []
+              }
+            ],
+            "optionCoverageGroupLineCode": {},
+            "sharedAdjustment": false,
+            "baseDiscretionaryPercent": -12,
+            "overrideDiscretionaryPercent": -22,
+            "totalAdjustment": -1581,
+            "adjustments": [
+              { "id": 33106, "adjustmentType": "Market", "baseValue": 0, "overrideValue": 0 },
+              { "id": 33107, "adjustmentType": "Claims", "baseValue": 0, "overrideValue": 0 },
+              { "id": 33108, "adjustmentType": "Risk Management", "baseValue": 0, "overrideValue": 0 },
+              { "id": 33109, "adjustmentType": "Contract", "baseValue": 0, "overrideValue": 0 },
+              { "id": 33110, "adjustmentType": "Other", "baseValue": 0, "overrideValue": 0 }
+            ],
+            "lloydsMaxDiscretionaryAdjustment": -67,
+            "nasMaxMarketAdjustment": -22,
+            "minimumLloydsRetentionValue": 0,
+            "isEnabled": true,
+            "nonAdjustedSubPremium": 0
+          }
+        ],
+        "isCommissionChanged": false,
+        "competingCarrierRate": 0,
+        "isReviewRequired": false,
+        "isApprovalRequired": false,
+        "targetPremium": 0,
+        "useTargetPremium": false
+      }
+    ]
+  }
+}

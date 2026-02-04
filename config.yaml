@@ -1,0 +1,179 @@
+# InRule Cyber Premium Calculator Configuration
+# =============================================
+# API credentials can be overridden via environment variables:
+#   INRULE_API_KEY, INRULE_USERNAME, INRULE_PASSWORD
+# Or via a .env file (see .env.example)
+
+api:
+  url: "https://nas-dev.inrulecloud.com/InRuleRuleEngineService/HttpService.svc/ExecuteRuleSet"
+  catalog_url: "https://nas-dev.inrulecloud.com/InRuleCatalogService/Service.svc"
+  api_key: ""
+  username: ""
+  password: ""
+  rule_app_name: "SnapUnderwriting"
+  entity_name: "Submission"
+  rule_set_name: "RS_Rater"
+  timeout: 30
+
+defaults:
+  limit_group: "1MM"
+  agg_limit_group: "1MM"
+  starting_revenue: 0
+  ending_revenue: 350000000
+  increment: 10000000
+
+limit_options:
+  - "500K"
+  - "1MM"
+  - "2MM"
+  - "3MM"
+  - "5MM"
+
+# Revenue-to-retention mapping. Each entry defines an upper bound (exclusive).
+# The last entry with max_revenue: null is the catch-all for values above all thresholds.
+retention_map:
+  - max_revenue: 2500000
+    retention: 2500
+  - max_revenue: 5000000
+    retention: 5000
+  - max_revenue: 10000000
+    retention: 5000
+  - max_revenue: 20000000
+    retention: 10000
+  - max_revenue: 30000000
+    retention: 25000
+  - max_revenue: 50000000
+    retention: 25000
+  - max_revenue: 75000000
+    retention: 25000
+  - max_revenue: 100000000
+    retention: 25000
+  - max_revenue: 150000000
+    retention: 25000
+  - max_revenue: 250000000
+    retention: 50000
+  - max_revenue: 500000000
+    retention: 100000
+  - max_revenue: 1000000000
+    retention: 100000
+  - max_revenue: null
+    retention: 250000
+
+# Parallel execution settings
+concurrency:
+  max_workers: 5
+
+business_classes:
+  - "Accounting, Auditing, and Bookkeeping"
+  - "Advertising Agency"
+  - "Application Service Provider"
+  - "Architect and Engineers"
+  - "Audio/ Video Design, Installation and Consulting"
+  - "Auto Dealers"
+  - "Banking/Finance/Funds Transfer"
+  - "Broadcasting/ Production Services"
+  - "Business Consulting"
+  - "Business to Business (Manufacturing, Distribution, and Wholesale Trade)"
+  - "Casinos"
+  - "Clinical Trials/ Laboratories/ Testing Facilities/ R&D"
+  - "Collection Agencies"
+  - "Compliance Consultants"
+  - "Computer Maintenance"
+  - "Computer Recycling/ Refurbish/ Resale"
+  - "Construction"
+  - "Contractor"
+  - "Credit Union"
+  - "Data Management Service"
+  - "Electronic Health Record/ Medical Record host"
+  - "Employee Benefits Administration"
+  - "Employee Screening/ Background Checks"
+  - "Employment Agencies"
+  - "Employment Consultant"
+  - "Environmental Consultant"
+  - "Event Planning"
+  - "Expert Witness"
+  - "Financial Advisor/Investment Advisor"
+  - "Freight Forwarding/ Fulfillment Services"
+  - "Graphic Design"
+  - "Healthcare Consultants"
+  - "Higher Education (Colleges, universities)"
+  - "Hospitality (Hotels, Motels)"
+  - "Hospitals"
+  - "Human Resource Consultant"
+  - "Insurance Agents & Brokers"
+  - "Insurance Carriers/ MGUs/ MGAs"
+  - "Internet Service Provider"
+  - "IT Project Managers and Outsourcing Companies"
+  - "Legal Services"
+  - "Library"
+  - "Loan Servicing/ Mortgage Broker"
+  - "Long Term Care/Nursing Home/Assisted Living Facility/ Skilled Nursing"
+  - "Managed Care Org (IPA, MSO, PPO, HMO)"
+  - "Management Consultant"
+  - "Market Research"
+  - "Marketing Consulting"
+  - "Medical Billers"
+  - "Medical Group"
+  - "Membership Organization"
+  - "Municipality"
+  - "Network Installation/ Maintenance"
+  - "Online Retailer"
+  - "Payment Services/ POS"
+  - "Payroll Services"
+  - "Pharmacy"
+  - "Printers/ Publishers"
+  - "Property Managers"
+  - "Public Relations"
+  - "Radiology/ Imaging Centers"
+  - "Real Estate Agents"
+  - "Real Estate Investment/ Private Equity Firms"
+  - "Records/Document Services"
+  - "Religious Organization"
+  - "Restaurants"
+  - "Retail Sales"
+  - "Schools (K-12)"
+  - "Security Consultants"
+  - "Social Networking"
+  - "Social Service Agency"
+  - "Software Development"
+  - "Software Programming"
+  - "Sports Clubs/ Gyms/ Country Clubs"
+  - "Systems Design"
+  - "Telecommunications Carrier"
+  - "Telecommunications Consulting"
+  - "Telemarketing/ Call Center"
+  - "Title / Escrow Services"
+  - "Tour Operator"
+  - "Third Party Administrator"
+  - "Translation Services"
+  - "Transportation"
+  - "Travel Agencies"
+  - "Utility Company"
+  - "Vocational School"
+  - "Website Design"
+  - "Financial Transactions Processing, Reserve, and Clearinghouse Activities"
+  - "Adult Entertainment"
+  - "Cryptocurrency"
+  - "Cannabis-Growing/Dispensing"
+  - "Political"
+  - "E-Discovery"
+  - "Loyalty and Rewards program"
+  - "Public Entity"
+  - "Trading Platform"
+  - "Real Estate Developers"
+  - "Payment Processors"
+  - "Marijuana Dispensary"
+  - "Dating Sites"
+  - "Call Centers"
+  - "Bitcoin"
+  - "Background Screening/ Employee checks"
+  - "Program Packet - Auto Dealer"
+  - "Program Packet - Bolton Schools"
+  - "Program Packet - CRC Swett Best Western"
+  - "Program Packet - Hurtado Electric Co-Op"
+  - "Program Packet - IMA ERM & Captive Members"
+  - "Program Packet - Lawyers"
+  - "Program Packet - Schools"
+  - "Program Packet - Willis Heritage HOA"
+  - "Real Estate Services"
+  - "Miscellaneous Professional Services"
